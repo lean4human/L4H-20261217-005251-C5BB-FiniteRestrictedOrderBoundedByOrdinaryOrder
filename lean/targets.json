@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005251-C5BB-FiniteRestrictedOrderBoundedByOrdinaryOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "65f14e086b1dfbc904a0ec7b088ed1f2b3c69eda67a3a71c87d8c7bcbfb6c4ee",
+      "source": {
+        "revision": "44b178251b170c9ac5d14f052c710836cbca545d",
+        "path": "README.md",
+        "sha256": "f4d1c51979d47589e7c6dc584938842fc08b5bfa16fbd19e7fed7b11d7340a72",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed page 206 (PDF page 4), concluding remarks, item 3(ii).",
+        "prior_credit": "Hennecart proved the optimal bound for ordinary order two. Hegyvári, Hennecart and Plagne gave an exponential lower bound for any general bound, by constructing bases with finite restricted order."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a function $f\\colon\\mathbb N\\to\\mathbb N$ such that every asymptotic additive basis $A$ of ordinary order $h$ with finite restricted order satisfies $\\operatorname{ord}_R(A)\\le f(h)$? The same function must work for every such basis.",
+          "title": "Can ordinary order uniformly bound finite restricted order?",
+          "value": "This asks whether the number of distinct summands can be controlled uniformly using only the ordinary order, among bases that admit a finite bound with distinct summands."
+        },
+        "zh": {
+          "statement": "是否存在函数 $f\\colon\\mathbb N\\to\\mathbb N$，使得每个普通阶为 $h$ 且具有有限限制阶的渐近加法基 $A$ 都满足 $\\operatorname{ord}_R(A)\\le f(h)$？同一个函数须适用于所有这样的加法基。",
+          "title": "普通阶能否统一控制有限限制阶？",
+          "value": "这个问题考察，在确实存在有限限制阶的加法基中，只知道普通阶能否给出互异加数个数的统一上界。"
+        }
+      }
+    }
+  }
 }
